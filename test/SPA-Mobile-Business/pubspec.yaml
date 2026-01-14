@@ -1,0 +1,72 @@
+name: spaowner2
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+#! LAST RUN BUILD COMMAND: flutter build appbundle --build-name=1.0.4 --build-number=5
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  # so far app works fine with flutter 3.19.5
+
+dependencies:
+  animated_notch_bottom_bar: ^1.0.0
+  auto_size_text: ^3.0.0
+  cached_network_image: ^3.3.1
+  calendar_view: ^1.2.0
+  carousel_slider: ^4.2.1
+  cupertino_icons: ^1.0.8
+  drop_down_list: ^0.0.6
+  duration_picker: ^1.2.0
+  elegant_notification: ^2.2.0
+  flag: ^7.0.0
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.3.10
+  fluttertoast: ^8.2.5
+  google_maps_flutter: ^2.5.3
+  google_places_flutter: ^2.0.8
+  google_sign_in: ^6.2.1
+  html: ^0.15.4
+  http: ^1.2.0
+  image_picker: ^1.0.8
+  intl: ^0.18.1
+  jumping_dot: ^0.0.7
+  just_audio: ^0.9.37
+  multi_image_picker_plus: ^0.0.3
+  multiselect: ^0.1.0
+  permission_handler: ^11.3.1
+  progressive_time_picker: ^1.0.1
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  syncfusion_flutter_calendar: 21.2.9
+  syncfusion_localizations: ^21.2.10
+  translator: ^1.0.0
+  url_launcher: ^6.3.0
+
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  change_app_package_name: ^1.1.0
+  flutter_lints: ^2.0.0
+flutter_icons:
+  android: true
+  image_path: "lib/assets/launcher.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/
+
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: lib/assets/fonts/Montserrat-Regular.ttf
+        - asset: lib/assets/fonts/Montserrat-Bold.ttf
+
+    - family: MontserratExtraBold
+      fonts:
+        - asset: lib/assets/fonts/Montserrat-ExtraBold.ttf

@@ -1,14 +1,14 @@
-﻿.dart_tool/
-build/
-android/
-ios/
-windows/
-macos/
-linux/
-web/
-.idea/
-.vscode/
-*.zip
-*.rar
-*.png
-*.jpg
+﻿# Ignore all files
+*
+
+# But keep directories (so git can descend)
+!*/
+
+# Allow Flutter source
+!**/pubspec.yaml
+!**/lib/**
+!**/assets/**
+
+# Always keep git files
+!.gitignore
+!README.md
